@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "N1752831980416",
+      "label": "Hello! Welcome to Transit Mapper.",
+      "label_position": [
+        10,
+        -7
+      ],
+      "label_text_degree": 90,
+      "coordinates": [
+        2,
+        3
+      ],
+      "type": "standard_black",
+      "type_rotation": 90,
+      "size": 20
+    },
+    {
+      "id": "N1752832025990",
+      "label": "Here's gonna be link to a youtube tutorial when I'll have motivation to make it:",
+      "label_position": [
+        10,
+        -7
+      ],
+      "label_text_degree": 90,
+      "coordinates": [
+        2,
+        1
+      ],
+      "type": "standard_black",
+      "type_rotation": 90,
+      "size": 20
+    }
+  ],
+  "segments": [
+    {
+      "id": "S1752832072865",
+      "start_node": "N1752832025990",
+      "end_node": "N1752831980416",
+      "route": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "lines": [
+        "L142309497",
+        "L142295185"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": "L142295185",
+      "label": "M1",
+      "color": "#0008ff",
+      "thickness": 20
+    }
+  ],
+  "rivers": [],
+  "icons": [],
+  "labels_size": 20,
+  "labels_color": "#000000",
+  "background_image": "/static/images/background.png"
+}
